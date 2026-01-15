@@ -1,0 +1,5 @@
+{
+  "description": "Calculadora médica avanzada basada en el score Hunault 2017 para predicción de concepción natural con recomendaciones clínicas según el punto de corte del 30%.",
+  "requestFramePermissions": [],
+  "name": "Calculadora Hunault"
+}
